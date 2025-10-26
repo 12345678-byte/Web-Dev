@@ -1,0 +1,106 @@
+/* 1. Global Reset and Body Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* This makes sizing elements easier */
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #2f3e46; /* Dark background from target image */
+  color: #333;
+  
+  /* Use flexbox to center the card on the page */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem; /* Adds space on mobile */
+}
+
+/* 2. The Card Itself */
+.card {
+  background-color: white;
+  border-radius: 16px; /* More rounded corners */
+  overflow: hidden; /* This is KEY to clipping the image's corners */
+  
+  /* Use box-shadow for the "float" effect, not border */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  
+  /* Remove fixed height, let content define it */
+  /* Use max-width to make it responsive */
+  width: 100%; 
+  max-width: 360px;
+}
+
+/* 3. The Card Image */
+.card-img {
+  width: 100%; /* Make image fill the card width */
+  height: auto; /* Maintain aspect ratio */
+  display: block; /* Removes any extra space below the image */
+}
+
+/* 4. The Content Wrapper */
+.card-content {
+  padding: 24px; /* Give all text content consistent padding */
+}
+
+/* 5. The Tags */
+.card-tags {
+  margin-bottom: 12px;
+}
+
+.card-tags span {
+  background-color: #f3f4f6; /* Light grey background */
+  color: #555; /* Darker grey text */
+  font-size: 0.75rem; /* 12px */
+  font-weight: 500;
+  padding: 4px 12px; /* Vertical and horizontal padding */
+  border-radius: 999px; /* This makes it pill-shaped */
+  margin-right: 6px;
+  
+  /* Remove the old border */
+  border: none; 
+  box-shadow: 2px 2px 2px 2px rgb(145, 141, 141);
+}
+
+/* 6. Text Styling */
+h2 {
+  font-size: 1.5rem; /* 24px */
+  font-weight: 600;
+  color: #111827; /* Dark black */
+  margin-bottom: 8px;
+}
+
+p {
+  font-size: 0.9rem; /* 14px */
+  color: #6b7280; /* Softer grey for paragraph */
+  line-height: 1.6; /* Improves readability */
+  margin-bottom: 20px;
+}
+
+/* 7. Button Styling */
+.button-container {
+  /* Use text-align to center the inline-block button */
+  text-align: center;
+}
+
+.read-more-btn {
+  background-color: #eef2ff; /* Light blue background */
+  color: #4338ca; /* Darker blue text */
+  border: none;
+  border-radius: 999px; /* Pill shape */
+  padding: 10px 24px;
+  
+  font-family: "Poppins", sans-serif; /* Ensure button uses the font */
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer; /* Show a hand pointer on hover */
+  transition: background-color 0.2s;
+
+}
+
+.read-more-btn:hover {
+  background-color: #e0e7ff; /* Slightly darker on hover */
+}
